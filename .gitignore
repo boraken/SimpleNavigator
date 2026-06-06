@@ -1,0 +1,19 @@
+# Build output
+build/
+out/
+
+# Compiled class files and archives
+*.class
+*.jar
+
+# Generated Graphviz artifacts
+*.dot
+*.png
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+*.iml
+.vscode/
