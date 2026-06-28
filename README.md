@@ -13,7 +13,6 @@ branch-and-bound brute force for comparison).
 - [Project Layout](#project-layout)
 - [Algorithms](#algorithms)
 - [Testing](#testing)
-- [License](#license)
 
 ## Requirements
 
@@ -112,8 +111,3 @@ hand-computed references, cross-validation (Floyd-Warshall vs Dijkstra), and the
 known optimum of the 11-vertex graph. ACO is seeded (`new GraphAlgorithms(42L)`)
 for reproducibility. JUnit is intentionally not used to keep the build
 dependency-free; `TestUtils` provides the minimal assertion set.
-
-## License
-
-Educational project (School 21 curriculum). No license granted for external
-use — see [LICENSE](LICENSE) for the full terms.
